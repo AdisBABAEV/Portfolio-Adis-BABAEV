@@ -2,8 +2,7 @@
 
 > Conception, déploiement et sécurisation d'infrastructures **Azure** pilotées par le code (**IaC**), avec une approche **CI/CD**, **sécurité by design** et **observabilité**.
 
-📍 Île-de-France, France
-🔗 [LinkedIn](#) · ✉️ [Contact](#) · 📄 [Mon CV](#)
+🔗 [LinkedIn](https://fr.linkedin.com/in/adis-babaev) · ✉️ [Contact](adis.babaev28100@gmail.com) 
 
 ---
 
