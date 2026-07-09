@@ -1,8 +1,25 @@
-# Adis BABAEV — Ingénieur Cloud / DevOps
+<div align="center">
 
-> Conception, déploiement et sécurisation d'infrastructures **Azure** pilotées par le code (**IaC**), avec une approche **CI/CD**, **sécurité by design** et **observabilité**.
+# Adis BABAEV
 
-🔗 [LinkedIn](https://fr.linkedin.com/in/adis-babaev) · ✉️ [Contact](adis.babaev28100@gmail.com) 
+### ☁️ Ingénieur Cloud / DevOps — Azure · Terraform · CI/CD
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://fr.linkedin.com/in/adis-babaev)
+[![Email](https://img.shields.io/badge/Email-adis.babaev28100%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:adis.babaev28100@gmail.com)
+
+</div>
+
+> 🎯 Conception, déploiement et sécurisation d'infrastructures **Azure** pilotées par le code (**IaC**), avec une approche **CI/CD**, **security by design** et **observabilité**.
+
+---
+
+## 📜 Certifications
+
+| Certification | Statut |
+|---|---|
+| 🎓 **Titre RNCP Niveau 7** — Expert en développement et déploiement de solutions numériques sécurisées | 🗓️ Obtention prévue en septembre 2026 |
+| 🎓 **Titre RNCP Niveau 6** — Administrateur des systèmes d'information | ✅ Obtenu en septembre 2024 |
+| ☁️ **Microsoft Certified: Azure Administrator Associate (AZ-104)** | 📚 En préparation |
 
 ---
 
@@ -11,70 +28,169 @@
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/AKS-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white)
+![AKS](https://img.shields.io/badge/AKS-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 
 | Domaine | Technologies |
 |---|---|
-| **Cloud** | Microsoft Azure (IaaS / PaaS), Azure Policies, Entra ID |
-| **Infrastructure as Code** | Terraform (architecture modulaire), ARM |
-| **CI/CD** | GitHub Actions, pipelines de déploiement automatisés |
-| **Réseau & Sécurité** | Application Gateway / WAF v2, VPN Point-to-Site & Site-to-Site, Key Vault, Entra ID |
-| **Observabilité** | Log Analytics Workspace, Application Insights |
-| **Messaging** | Azure Service Bus (topics, queues, subscriptions) |
+| ☁️ **Cloud** | `Azure` |
+| 🏗️ **Infrastructure as Code** | `Terraform` · `AzAPI` |
+| 🔄 **CI/CD** | `GitHub Actions` · `Azure DevOps` |
+| 📦 **Conteneurs & orchestration** | `AKS` · `Helm` |
+| 💻 **Scripting** | `PowerShell` · `Azure CLI` · `Bash` |
+| 🛡️ **Sécurité & gouvernance** | `Azure Policy` · `Key Vault` · `WAF v2` |
+| 📊 **Observabilité** | `Azure Monitor` · `Log Analytics` · `Application Insights` |
 
 ---
 
-## 🚀 Missions & réalisations
+## 🚀 Missions & réalisations — Bouygues Construction
 
-> Les missions ci-dessous sont décrites de manière **anonymisée** (aucun nom de client, ressource ou configuration interne).
+> ℹ️ Les missions ci-dessous sont décrites de manière **anonymisée** : aucun nom de client, de ressource ou de configuration interne n'est mentionné.
 
-### Déploiement d'une infrastructure Azure en Infrastructure as Code
-**Contexte** — Mise en place d'une infrastructure cloud complète à partir de zéro pour un environnement applicatif multi-tiers.
-**Actions** — Conception d'une architecture Terraform **modulaire** (séparation modules réutilisables / orchestrateur), industrialisation du déploiement via des pipelines **GitHub Actions**, application de garde-fous de conformité via **Azure Policies**.
-**Stack** — Terraform · GitHub Actions · Azure · Azure Policies
+### 🏗️ Infrastructure as Code
+
+#### Conception modulaire de déploiements d'infrastructures Azure
+
+**Contexte** — Livraison d'infrastructures applicatives complètes, *from scratch*, pour plusieurs environnements applicatifs multi-tiers.
+
+**Actions** — Conception d'une architecture Terraform **modulaire** (séparation entre modules réutilisables et orchestrateur de déploiement) et industrialisation du déploiement via des pipelines **GitHub Actions**, en conformité avec les Azure Policies en vigueur.
+
 **Résultat** — Déploiements reproductibles, versionnés et auditables ; réduction du risque d'erreur manuelle et gouvernance renforcée.
 
-### Sécurisation des accès applicatifs (WAF & authentification)
+**Stack** — `Terraform` · `GitHub Actions` · `Azure` · `Azure Policy`
+
+#### Terraform inverse — Reprise d'infrastructures existantes
+
+**Contexte** — Plusieurs applications disposaient d'infrastructures Azure déployées manuellement, hors de toute gestion Terraform.
+
+**Actions** — Rédaction des configurations Terraform équivalentes aux ressources existantes, puis import de ces ressources dans le state (`tfstate`).
+
+**Résultat** — Infrastructures existantes intégrées au cycle de vie IaC : traçabilité, versionnement et évolutions maîtrisées.
+
+**Stack** — `Terraform` · `Azure`
+
+#### Mise en place d'un cluster AKS
+
+**Contexte** — Anticipation de l'arrivée de nouvelles applications nécessitant une plateforme d'orchestration de conteneurs.
+
+**Actions** — Configuration Terraform du cluster et des ressources associées, déploiements applicatifs via des charts **Helm**, le tout intégré aux workflows CI/CD.
+
+**Résultat** — Cluster AKS provisionné et géré en IaC, prêt à accueillir les futures applications.
+
+**Stack** — `Terraform` · `AKS` · `Helm` · `GitHub Actions`
+
+### ⚙️ CI/CD & Automatisation
+
+#### Automatisation des livraisons de services via le catalogue de services
+
+**Contexte** — Besoin de créer et de livrer automatiquement des souscriptions, ressources et infrastructures Azure à partir des demandes issues du catalogue de services.
+
+**Actions** — Conception de la chaîne CI/CD / IaC et mise en place de workflows GitHub Actions déclenchés par appels **API REST** (`workflow_dispatch`) depuis un orchestrateur, avec transmission des valeurs des formulaires en entrée des workflows.
+
+**Résultat** — Workflows de déploiement déclenchés automatiquement dès la soumission d'une demande de service : livraisons versionnées et auditables.
+
+**Stack** — `Terraform` · `GitHub Actions` · `Azure` · `Orchestrateur` · `API REST`
+
+#### Workflows de build applicatif et de déploiement d'artefacts (WAR)
+
+**Contexte** — Les Ops Leaders devaient disposer d'un moyen standardisé de builder et de déployer leurs applications.
+
+**Actions** — Création de workflows complets consommant les releases GitHub (embarquant la configuration applicative) afin de builder puis déployer les artefacts (WAR).
+
+**Résultat** — Déploiements applicatifs standardisés, déclenchés à la demande via `workflow_dispatch`.
+
+**Stack** — `GitHub Actions` · `GitHub Releases`
+
+#### Scripting PowerShell / Azure CLI / AzAPI
+
+**Contexte** — Certaines opérations d'exploitation cloud et de gestion avancée des ressources déployées nécessitaient une automatisation, au-delà des capacités natives des configurations Terraform.
+
+**Actions** — Développement de scripts d'exploitation cloud (PowerShell, Azure CLI) à des fins d'automatisation, et utilisation d'**AzAPI** au sein de certaines configurations Terraform pour la gestion avancée des ressources.
+
+**Résultat** — Tâches d'exploitation automatisées et gestion avancée des ressources d'infrastructure déployées, y compris directement depuis Terraform.
+
+**Stack** — `PowerShell` · `Azure CLI` · `AzAPI` · `Terraform`
+
+### 🛡️ Gouvernance & Conformité
+
+#### Gestion des Azure Policies via Terraform
+
+**Contexte** — Les policies Azure (définitions, initiatives, assignations) étaient gérées manuellement, sans versionnement ni traçabilité.
+
+**Actions** — Conception d'une configuration Terraform dédiée, alimentée par fichiers CSV, et industrialisation du déploiement via des workflows **GitHub Actions** et des pipelines **Azure DevOps**.
+
+**Résultat** — Policies Azure gérées *as code* ; réduction du risque d'erreur manuelle et gouvernance renforcée.
+
+**Stack** — `Terraform` · `Azure Policy` · `GitHub Actions` · `Azure DevOps`
+
+### 🚦 Run & Mises en production
+
+#### Accompagnement des mises en production & montées de socle
+
+**Contexte** — En tant que concepteur de la majorité des workflows, accompagnement des Ops Leaders dans leurs démarches de mise en production et de montée de socle.
+
+**Actions** — Pilotage des montées de socle via les workflows de gestion d'infrastructure, et des mises en production via les workflows de build.
+
+**Résultat** — Mises en production et montées de socle outillées, reproductibles et sécurisées.
+
+**Stack** — `GitHub Actions` · `Terraform`
+
+---
+
+## 🎓 Projet académique — Étude de marché assistée par IA
+
+Mise en place d'une application connectée à un **agent IA hébergé sur Google Vertex AI**, permettant de réaliser des études de marché à partir de trois critères : **nom du client**, **zone géographique** et **secteur d'activité**.
+
+### 🧱 Architecture & déploiement en briques
+
+Déploiement de l'infrastructure CI/CD / IaC **en briques** sur Azure, via un repository GitHub de déploiement (orchestrateur) et des repositories de modules — *un repo par ressource*.
+
+**Stack** — `Azure` · `Terraform` · `GitHub Actions` · `Google Vertex AI`
+
+### 🛡️ Sécurisation des accès applicatifs (WAF & authentification)
+
 **Contexte** — Exposition sécurisée d'applications web et gestion des identités.
-**Actions** — Configuration d'une **Application Gateway avec WAF v2**, mise en place de l'authentification via **Entra ID** (résolution de problématiques d'autorisation multi-tenant), centralisation des secrets dans **Azure Key Vault**.
-**Stack** — Application Gateway · WAF v2 · Entra ID · Key Vault
+
+**Actions** — Configuration d'une **Application Gateway avec WAF v2** au sein du module Terraform dédié, centralisation des secrets dans **Azure Key Vault**.
+
 **Résultat** — Surface d'attaque réduite, gestion des secrets centralisée et conforme aux bonnes pratiques.
 
-### Connectivité réseau hybride & multi-site
+**Stack** — `Application Gateway` · `WAF v2` · `Key Vault`
+
+### 🌐 Connectivité réseau hybride & multi-site
+
 **Contexte** — Besoin d'interconnexion sécurisée entre plusieurs sites et le cloud.
+
 **Actions** — Mise en place de tunnels **VPN Point-to-Site et Site-to-Site**, configuration de la réplication d'annuaire multi-site.
-**Stack** — Azure VPN Gateway · P2S / S2S · Active Directory
+
 **Résultat** — Accès distant sécurisé et connectivité inter-sites fiabilisée.
 
-### Migration & sécurisation d'un bus de messages (Azure Service Bus)
-**Contexte** — Reprise d'une infrastructure de messaging ne respectant pas les standards de sécurité (droits positionnés au niveau du namespace).
-**Actions** — Définition d'une **nomenclature normalisée** des topics, queues et subscriptions ; refonte du modèle de droits (**un sender par application émettrice, un receiver par application consommatrice**, droits positionnés au niveau des ressources et non du namespace) ; audit des paramètres (TTL, dead-lettering, lock duration…).
-**Stack** — Azure Service Bus · Entra ID · Terraform
-**Résultat** — Principe du moindre privilège appliqué, traçabilité et lisibilité de l'infrastructure améliorées.
+**Stack** — `Azure VPN Gateway` · `P2S / S2S` · `Active Directory`
 
-### Mise en place de l'observabilité
+### 📊 Observabilité
+
 **Contexte** — Manque de visibilité sur le comportement des applications et de l'infrastructure.
+
 **Actions** — Déploiement de **Log Analytics Workspace** et **Application Insights**, définition des métriques et journaux clés, rédaction de la documentation d'architecture de monitoring.
-**Stack** — Log Analytics · Application Insights · Azure Monitor
+
 **Résultat** — Détection plus rapide des incidents et pilotage par la donnée.
 
-### Application de transcription vocale (projet hackathon)
-**Contexte** — Développement d'une application de génération automatique de comptes rendus à partir de la voix, pour un usage terrain.
-**Actions** — Conception d'un pipeline de transcription voix → texte structuré basé sur des services **Azure AI**.
-**Stack** — Azure · services de transcription / IA
-**Résultat** — Prototype fonctionnel livré dans le cadre d'un hackathon.
+**Stack** — `Azure Monitor` · `Log Analytics` · `Application Insights`
+
+### 🖥️ Aperçu de l'application
+
+<div align="center">
+  <img width="850" alt="Interface de l'application d'étude de marché assistée par IA" src="https://github.com/user-attachments/assets/bcce4cb3-c4ac-4a59-b198-105c4865a34a" />
+  <br>
+  <em>Interface de l'application du projet</em>
+</div>
 
 ---
 
-## 📜 Certifications
-
-- **Microsoft Certified: Azure Administrator Associate (AZ-104)** — *en préparation*
-- **Titre RNCP Niveau 6** — *Obtenu en septembre 2024*
-
-
----
-
-
-
-*Ce portfolio présente des missions réalisées en environnement professionnel et académique. Tout contenu confidentiel (clients, configurations, secrets) a été volontairement anonymisé.*
+<div align="center">
+<em>Ce portfolio présente des missions réalisées en environnement professionnel et académique.<br>
+Tout contenu confidentiel (clients, configurations, secrets) a été volontairement anonymisé.</em>
+</div>
